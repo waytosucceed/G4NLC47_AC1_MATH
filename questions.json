@@ -1,0 +1,42 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "If you pick a marble without looking, how likely is it that it is a red marble?<br><img width='20%' src='./question/2.png'>",
+    "options": ["Certain", "Likely", "Impossible", "Even chance"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q2",
+    "question": "The statements below are about your mother. Which of these statements are impossible?",
+    "options": [
+      "She comes to home by car",
+      "She is older than you.",
+      "She teaches mathematics",
+      "She is shorter than you"
+    ],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q3",
+    "question": "If you select a marble without looking, which colour are you most likely to pick?<br><img width='20%' src='./question/1.png'>",
+    "options": ["Orange", "Black", "Neither"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q4",
+    "question": "If you select a candy from below, how likely is it a green?<br><img width='20%' src='./question/3.png'>",
+    "options": ["Likely", "Certain", "Impossible"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q5",
+    "question": "Sam stopped the game and decided to go to his aunty’s house by train. Which of the following can be a likely event?",
+    "options": [
+      
+      "He is going to school",
+      "He is washing clothes",
+      "He is listening to music"
+    ],
+    "correct": 2
+  }
+]
